@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-telegram-bot
+playwright
+beautifulsoup4
+httpx
+python-dotenv
+jinja2
+python-slugify

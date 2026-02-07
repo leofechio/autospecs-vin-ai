@@ -1,0 +1,20 @@
+version: '3.8'
+
+services:
+  autospecs:
+    build: .
+    container_name: autospecs_master
+    restart: always
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+    ports:
+      - "8005:8005"
+    env_file:
+      - .env
+    volumes:
+      - .:/app
+    environment:
+      - PYTHONUNBUFFERED=1
